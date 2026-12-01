@@ -42,7 +42,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -50,8 +50,8 @@
 
 <!-- NAV -->
 <header class="nav-wrapper" id="navbar">
-  <nav class="nav-inner">
-    <a href="#hero" class="nav-logo">PC<span class="logo-dot">.</span></a>
+  <nav class="nav-inner" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo">Pavan Chary</a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -62,73 +62,47 @@
     </ul>
     <div class="nav-actions">
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <span class="theme-icon">☀</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
       </button>
-      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <a class="nav-cta" href="#contact">Hire me <span aria-hidden="true">↗</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 </header>
 
+<main>
 <!-- HERO -->
-<section class="hero" id="hero">
-  <div class="hero-bg">
-    <div class="hero-grid"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-  </div>
+<section class="hero" id="hero" aria-labelledby="hero-name">
   <div class="hero-content">
-    <div class="hero-badge">Available for opportunities</div>
-    <h1 class="hero-name">Pavan Chary</h1>
-    <p class="hero-title">
-      <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
-    </p>
-    <p class="hero-desc">CS graduate who genuinely enjoys building software — figuring out how pieces fit together and seeing something work end-to-end. From computer vision pipelines to AI-powered document assistants.</p>
+    <p class="hero-location">Hyderabad, India</p>
+    <h1 class="hero-name" id="hero-name">Pavan Chary</h1>
+    <p class="hero-title">Software engineer</p>
+    <p class="hero-desc">I build software end to end, from computer vision pipelines to document search and full-stack web apps.</p>
     <div class="hero-cta">
       <a href="assets/resume.pdf" download class="btn btn-primary">
-        <span>↓</span> Download Resume
+        Download résumé <span aria-hidden="true">↓</span>
       </a>
-      <a href="#contact" class="btn btn-ghost">Get in Touch →</a>
-    </div>
-    <div class="hero-social">
-      <a href="https://github.com/Pavan67u" target="_blank" rel="noopener" class="social-link">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-        GitHub
-      </a>
-      <a href="https://linkedin.com/in/pavan-chary-5863873aa" target="_blank" rel="noopener" class="social-link">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        LinkedIn
-      </a>
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=charypavan685@gmail.com" target="_blank" rel="noopener" class="social-link">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
-        Email
-      </a>
+      <a href="#contact" class="btn btn-ghost">Get in touch <span aria-hidden="true">↗</span></a>
     </div>
   </div>
-  <div class="hero-visual">
-    <div class="code-card glass">
-      <div class="code-header">
-        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-        <span class="code-filename">pavan.py</span>
+  <figure class="hero-visual" aria-labelledby="pipeline-title">
+    <div class="pipeline">
+      <div class="pipeline-heading">
+        <span class="pipeline-label">Project walkthrough</span>
+        <p id="pipeline-title">Smart Traffic Monitoring System</p>
       </div>
-      <pre class="code-body"><code><span class="kw">class</span> <span class="cls">PavanChary</span>:
-    <span class="kw">def</span> <span class="fn">__init__</span>(self):
-        self.role = <span class="str">"Software Developer"</span>
-        self.location = <span class="str">"Hyderabad, IN"</span>
-        self.languages = [
-            <span class="str">"Python"</span>, <span class="str">"Java"</span>, <span class="str">"C"</span>, <span class="str">"SQL"</span>
-        ]
-        self.stack = [
-            <span class="str">"FastAPI"</span>, <span class="str">"React"</span>, <span class="str">"Docker"</span>
-        ]
-        self.passion = <span class="str">"end-to-end systems"</span>
-
-    <span class="kw">def</span> <span class="fn">build</span>(self, idea):
-        <span class="kw">return</span> ship(idea) <span class="cmt"># ✓</span></code></pre>
+      <ol class="pipeline-steps">
+        <li><span class="pipeline-index" aria-hidden="true">01</span><strong>Detect vehicles</strong><span>YOLOv8</span></li>
+        <li><span class="pipeline-index" aria-hidden="true">02</span><strong>Track across frames</strong><span>ByteTrack</span></li>
+        <li><span class="pipeline-index" aria-hidden="true">03</span><strong>Check traffic rules</strong><span>Red lights &amp; lanes</span></li>
+        <li><span class="pipeline-index" aria-hidden="true">04</span><strong>Store violations</strong><span>Evidence &amp; records</span></li>
+      </ol>
+      <a class="pipeline-link" href="https://github.com/Pavan67u/smart_traffic" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a>
     </div>
-  </div>
+    <figcaption>Computer vision · Python, OpenCV, SQLite</figcaption>
+  </figure>
 </section>
 
 <!-- ABOUT -->
@@ -136,7 +110,7 @@
   <div class="container">
     <div class="section-header">
       <span class="section-tag">About</span>
-      <h2>Building things that work end-to-end</h2>
+      <h2>Engineering from database to interface</h2>
     </div>
     <div class="about-grid">
       <div class="about-text">
@@ -145,12 +119,12 @@
         <p>I value clear code, maintainable architecture, thoughtful database design, and learning tools deeply enough to explain and use them well. I’m looking for software engineering opportunities where I can contribute to real products and continue growing.</p>
         <div class="about-stats">
           <div class="stat">
-            <span class="stat-num">6+</span>
-            <span class="stat-label">Selected Projects</span>
+            <span class="stat-num">16</span>
+            <span class="stat-label">Projects in the catalog</span>
           </div>
           <div class="stat">
-            <span class="stat-num">6w</span>
-            <span class="stat-label">Govt. Internship</span>
+            <span class="stat-num">6 weeks</span>
+            <span class="stat-label">Government internship</span>
           </div>
           <div class="stat">
             <span class="stat-num">7.68</span>
@@ -159,31 +133,27 @@
         </div>
       </div>
       <div class="about-strengths">
-        <h3>Key Strengths</h3>
+        <h3>Strengths</h3>
         <div class="strength-list">
           <div class="strength-item">
-            <span class="strength-icon">⚙</span>
             <div>
               <strong>Systems thinking</strong>
               <p>Designs modular, maintainable architectures from first principles</p>
             </div>
           </div>
           <div class="strength-item">
-            <span class="strength-icon">🤖</span>
             <div>
               <strong>AI/ML integration</strong>
               <p>Connects CV models, vector search, and LLMs into working pipelines</p>
             </div>
           </div>
           <div class="strength-item">
-            <span class="strength-icon">🚀</span>
             <div>
               <strong>Fast learner</strong>
               <p>Picks up new frameworks and delivers within tight timelines</p>
             </div>
           </div>
           <div class="strength-item">
-            <span class="strength-icon">🐳</span>
             <div>
               <strong>Deployment-ready</strong>
               <p>Uses Docker and reproducible workflows where appropriate to simplify development and deployment</p>
@@ -203,79 +173,73 @@
       <h2>Technical toolkit</h2>
     </div>
     <div class="skills-grid">
-      <div class="skill-category glass">
+      <div class="skill-category">
         <div class="skill-cat-header">
-          <span class="cat-icon">💻</span>
           <h3>Languages</h3>
         </div>
         <div class="skill-tags">
-          <span class="tag tag-primary">Python</span>
-          <span class="tag tag-primary">Java</span>
-          <span class="tag tag-primary">C</span>
-          <span class="tag tag-primary">SQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+          <span class="tag">C</span>
+          <span class="tag">SQL</span>
         </div>
       </div>
-      <div class="skill-category glass">
+      <div class="skill-category">
         <div class="skill-cat-header">
-          <span class="cat-icon">🌐</span>
           <h3>Web & Backend</h3>
         </div>
         <div class="skill-tags">
-          <span class="tag tag-blue">FastAPI</span>
-          <span class="tag tag-blue">Flask</span>
-          <span class="tag tag-blue">React</span>
-          <span class="tag tag-blue">HTML/CSS</span>
-          <span class="tag tag-blue">REST APIs</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Flask</span>
+          <span class="tag">React</span>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">REST APIs</span>
         </div>
       </div>
-      <div class="skill-category glass">
+      <div class="skill-category">
         <div class="skill-cat-header">
-          <span class="cat-icon">🗄</span>
           <h3>Databases</h3>
         </div>
         <div class="skill-tags">
-          <span class="tag tag-green">MySQL</span>
-          <span class="tag tag-green">SQLite</span>
-          <span class="tag tag-green">Schema Design</span>
-          <span class="tag tag-green">Query Optimisation</span>
-          <span class="tag tag-green">Indexing</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Schema Design</span>
+          <span class="tag">Query Optimisation</span>
+          <span class="tag">Indexing</span>
         </div>
       </div>
-      <div class="skill-category glass">
+      <div class="skill-category">
         <div class="skill-cat-header">
-          <span class="cat-icon">🤖</span>
           <h3>AI / ML</h3>
         </div>
         <div class="skill-tags">
-          <span class="tag tag-purple">YOLOv8</span>
-          <span class="tag tag-purple">Computer Vision</span>
-          <span class="tag tag-purple">Vector Search</span>
-          <span class="tag tag-purple">RAG</span>
-          <span class="tag tag-purple">Object Detection</span>
+          <span class="tag">YOLOv8</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Vector Search</span>
+          <span class="tag">RAG</span>
+          <span class="tag">Object Detection</span>
         </div>
       </div>
-      <div class="skill-category glass">
+      <div class="skill-category">
         <div class="skill-cat-header">
-          <span class="cat-icon">🛠</span>
           <h3>Tools & DevOps</h3>
         </div>
         <div class="skill-tags">
-          <span class="tag tag-orange">Git</span>
-          <span class="tag tag-orange">GitHub</span>
-          <span class="tag tag-orange">Docker</span>
-          <span class="tag tag-orange">VS Code</span>
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Docker</span>
+          <span class="tag">VS Code</span>
         </div>
       </div>
-      <div class="skill-category glass">
+      <div class="skill-category">
         <div class="skill-cat-header">
-          <span class="cat-icon">📊</span>
           <h3>Data Analytics</h3>
         </div>
         <div class="skill-tags">
-          <span class="tag tag-teal">Data Literacy</span>
-          <span class="tag tag-teal">Statistics</span>
-          <span class="tag tag-teal">Spreadsheet Analysis</span>
-          <span class="tag tag-teal">Visualisation</span>
+          <span class="tag">Data Literacy</span>
+          <span class="tag">Statistics</span>
+          <span class="tag">Spreadsheet Analysis</span>
+          <span class="tag">Visualisation</span>
         </div>
       </div>
     </div>
@@ -290,17 +254,15 @@
       <h2>Where I've worked</h2>
     </div>
     <div class="timeline">
-      <div class="timeline-item reveal">
-        <div class="timeline-marker"></div>
-        <div class="timeline-card glass">
+      <div class="timeline-item">
+        <div class="timeline-card">
           <div class="timeline-header"><div><h3>Data Science & Analytics Intern</h3><p class="timeline-org">Zidio Development</p></div><span class="timeline-date">Oct 2026 – Jan 2027</span></div>
           <p class="timeline-location">Remote · Internship</p>
-          <p>Selected for a data science and analytics internship. Project deliverables and tools will be added as the work progresses.</p>
+          <p>Selected for a remote internship in data science and analytics.</p>
         </div>
       </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-marker"></div>
-        <div class="timeline-card glass">
+      <div class="timeline-item">
+        <div class="timeline-card">
           <div class="timeline-header">
             <div>
               <h3>Software Intern</h3>
@@ -308,20 +270,20 @@
             </div>
             <span class="timeline-date">Jun – Jul 2025</span>
           </div>
-          <p class="timeline-location">📍 Hyderabad, Telangana · Security-cleared facility</p>
+          <p class="timeline-location">Hyderabad, Telangana · Security-cleared facility</p>
           <ul class="timeline-points">
-            <li>Designed and built a document retrieval system to replace manual search across legacy records in a defence manufacturing environment</li>
+            <li>Designed and built a document retrieval system to search legacy records in a defence manufacturing environment</li>
             <li>Created a structured MySQL schema organising documents by type, date, department, and keyword — eliminated duplicate entries</li>
-            <li>Built indexed keyword-based search, significantly reducing lookup time vs prior manual processes</li>
+            <li>Built indexed keyword search to replace manual lookups</li>
             <li>Validated against 50+ test queries; documented across all SDLC stages</li>
             <li>Delivered within 6-week timeline as part of a 4-person team</li>
           </ul>
           <div class="timeline-stack">
-            <span class="tag tag-sm">MySQL</span>
-            <span class="tag tag-sm">Python</span>
-            <span class="tag tag-sm">Schema Design</span>
-            <span class="tag tag-sm">SDLC</span>
-            <span class="tag tag-sm">Docker</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">Schema Design</span>
+            <span class="tag">SDLC</span>
+            <span class="tag">Docker</span>
           </div>
         </div>
       </div>
@@ -334,62 +296,457 @@
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Projects</span>
-      <h2>Things I've built</h2>
+      <h2>Project catalog</h2>
+      <p class="section-desc">What each project does, how it works, and where to find the source</p>
     </div>
     <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="ai">AI/ML</button>
-      <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
-      <button class="filter-btn" data-filter="backend">Backend</button>
+      <button class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="ai">AI/ML</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="fullstack">Full-stack</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="backend">Backend</button>
+      <button class="filter-btn" aria-pressed="false" data-filter="web">Web</button>
     </div>
     <div class="projects-grid" id="projectsGrid">
-      <article class="project-card glass" data-tags="ai fullstack" data-featured="true">
-        <div class="project-featured-badge">Featured</div>
-        <div class="project-header"><div class="project-icon">🧭</div><div class="project-links"><a href="https://github.com/Pavan67u/research-radar" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="View Research Radar on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943-1.091 0-1.984.39-2.683 1.029z"/></svg></a></div></div>
-        <h3>Research Radar</h3><p>Research-paper discovery app using OpenAlex scholarly metadata, FastAPI, PostgreSQL, and TF-IDF similarity to help users find related academic work. Includes normalized paper, author, and topic data plus a Next.js interface.</p>
-        <div class="project-highlights"><span>Scholarly metadata ingestion</span><span>Explainable paper similarity</span><span>REST API + web UI</span></div>
-        <div class="project-stack"><span class="tag tag-sm tag-primary">FastAPI</span><span class="tag tag-sm tag-blue">Next.js</span><span class="tag tag-sm tag-purple">PostgreSQL</span><span class="tag tag-sm tag-green">SQLAlchemy</span><span class="tag tag-sm tag-orange">OpenAlex</span><span class="tag tag-sm tag-primary">TF-IDF</span><span class="tag tag-sm tag-blue">Docker</span></div>
+      <article class="project-card" data-tags="ai fullstack" data-featured="true">
+        <div class="project-header">
+          <h3>Research Radar</h3>
+          <a href="https://github.com/Pavan67u/research-radar" target="_blank" rel="noopener" class="project-source" aria-label="View Research Radar on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Research-paper discovery app using OpenAlex scholarly metadata, FastAPI, PostgreSQL, and TF-IDF similarity to help users find related academic work. Includes normalized paper, author, and topic data plus a Next.js interface.</p>
+        <div class="project-highlights">
+          <span>Scholarly metadata ingestion</span>
+          <span>Explainable paper similarity</span>
+          <span>REST API + web UI</span>
+        </div>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>TF-IDF with cosine similarity keeps paper recommendations explainable and runs without model downloads.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>About 400 papers in the quick-start dataset</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">FastAPI</span>
+          <span class="tag">Next.js</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">SQLAlchemy</span>
+          <span class="tag">OpenAlex</span>
+          <span class="tag">TF-IDF</span>
+          <span class="tag">Docker</span>
+        </div>
       </article>
-    
-      <article class="project-card glass" data-tags="ai fullstack" data-featured="true">
-        <div class="project-featured-badge">Featured</div>
-        <div class="project-header"><div class="project-icon">🚦</div><div class="project-links"><a href="https://github.com/Pavan67u/smart_traffic" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="View Smart Traffic Monitoring System on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943-1.091 0-1.984.39-2.683 1.029z"/></svg></a></div></div>
-        <h3>Smart Traffic Monitoring System</h3><p>Computer-vision pipeline that detects vehicles with YOLOv8, tracks them with ByteTrack, applies rule-based red-light and lane-violation checks, and stores violation records with supporting evidence.</p>
-        <div class="project-highlights"><span>Vehicle detection and tracking</span><span>Violation evidence generation</span><span>Dashboard and data export</span></div>
-        <div class="project-stack"><span class="tag tag-sm tag-primary">Python</span><span class="tag tag-sm tag-blue">YOLOv8</span><span class="tag tag-sm tag-purple">OpenCV</span><span class="tag tag-sm tag-green">ByteTrack</span><span class="tag tag-sm tag-orange">Flask</span><span class="tag tag-sm tag-primary">SQLite</span><span class="tag tag-sm tag-blue">Docker</span></div>
+
+      <article class="project-card" data-tags="ai fullstack" data-featured="true">
+        <div class="project-header">
+          <h3>Smart Traffic Monitoring System</h3>
+          <a href="https://github.com/Pavan67u/smart_traffic" target="_blank" rel="noopener" class="project-source" aria-label="View Smart Traffic Monitoring System on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Computer-vision pipeline that detects vehicles with YOLOv8, tracks them with ByteTrack, applies rule-based red-light and lane-violation checks, and stores violation records with supporting evidence.</p>
+        <div class="project-highlights">
+          <span>Vehicle detection and tracking</span>
+          <span>Violation evidence generation</span>
+          <span>Dashboard and data export</span>
+        </div>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>ByteTrack maintains vehicle identities across frames while explicit traffic rules evaluate their paths. This makes a flag traceable to a tracked vehicle and a rule.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 violation types</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">YOLOv8</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">ByteTrack</span>
+          <span class="tag">Flask</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Docker</span>
+        </div>
       </article>
-    
-      <article class="project-card glass" data-tags="ai fullstack" data-featured="true">
-        <div class="project-featured-badge">Featured</div>
-        <div class="project-header"><div class="project-icon">📚</div><div class="project-links"><a href="https://github.com/Pavan67u/doc-qa-assistant" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="View Document QA Assistant on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943-1.091 0-1.984.39-2.683 1.029z"/></svg></a></div></div>
-        <h3>Document QA Assistant</h3><p>Full-stack PDF question-answering app. Extracts document text, creates embeddings, retrieves relevant passages with FAISS, and generates answers using Gemma 2:9B through Ollama, with an optional OpenAI path.</p>
-        <div class="project-highlights"><span>PDF ingestion and chunking</span><span>Semantic vector retrieval</span><span>Conversation history</span></div>
-        <div class="project-stack"><span class="tag tag-sm tag-primary">Python</span><span class="tag tag-sm tag-blue">FastAPI</span><span class="tag tag-sm tag-purple">React</span><span class="tag tag-sm tag-green">FAISS</span><span class="tag tag-sm tag-orange">Sentence Transformers</span><span class="tag tag-sm tag-primary">Gemma 2:9B</span><span class="tag tag-sm tag-blue">RAG</span></div>
+
+      <article class="project-card" data-tags="ai fullstack" data-featured="true">
+        <div class="project-header">
+          <h3>Document QA Assistant</h3>
+          <a href="https://github.com/Pavan67u/doc-qa-assistant" target="_blank" rel="noopener" class="project-source" aria-label="View Document QA Assistant on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Full-stack PDF question-answering app. Extracts document text, creates embeddings, retrieves relevant passages with FAISS, and generates answers using Gemma 2:9B through Ollama, with an optional OpenAI path.</p>
+        <div class="project-highlights">
+          <span>PDF ingestion and chunking</span>
+          <span>Semantic vector retrieval</span>
+          <span>Conversation history</span>
+        </div>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>FAISS retrieves relevant PDF passages before generation, giving the answer model a focused set of excerpts.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 model backends</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">React</span>
+          <span class="tag">FAISS</span>
+          <span class="tag">Sentence Transformers</span>
+          <span class="tag">Gemma 2:9B</span>
+          <span class="tag">RAG</span>
+        </div>
       </article>
-    
-      <article class="project-card glass" data-tags="fullstack" data-featured="true">
-        <div class="project-featured-badge">Featured</div>
-        <div class="project-header"><div class="project-icon">⚡</div><div class="project-links"><a href="https://github.com/Side-Quest1/side-quest" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="View SideQuest on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943-1.091 0-1.984.39-2.683 1.029z"/></svg></a></div></div>
-        <h3>SideQuest</h3><p>Activity-first platform for discovering and coordinating real-world plans. The current prototype includes web and mobile flows, shared domain logic, activity creation, join requests, capacity tracking, and mock-backed coordination. Supabase persistence and live services remain planned.</p>
-        <div class="project-highlights"><span>Cross-platform web and mobile</span><span>Shared activity workflows</span><span>Mock-backed prototype</span></div>
-        <div class="project-stack"><span class="tag tag-sm tag-primary">Next.js</span><span class="tag tag-sm tag-blue">React Native</span><span class="tag tag-sm tag-purple">Expo</span><span class="tag tag-sm tag-green">TypeScript</span><span class="tag tag-sm tag-orange">Shared Packages</span></div>
+
+      <article class="project-card" data-tags="fullstack" data-featured="true">
+        <div class="project-header">
+          <h3>SideQuest</h3>
+          <a href="https://github.com/Side-Quest1/side-quest" target="_blank" rel="noopener" class="project-source" aria-label="View SideQuest on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Activity-first platform for discovering and coordinating real-world plans. The web and mobile clients support activity creation, join requests, and capacity tracking through a Supabase-backed workflow. A mock-backed mode is available for development.</p>
+        <div class="project-highlights">
+          <span>Cross-platform web and mobile</span>
+          <span>Shared activity workflows</span>
+          <span>Supabase-backed workflow</span>
+        </div>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>Web and mobile share activity rules in common packages, so join requests and capacity constraints can follow the same behavior on both platforms.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 client platforms</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Next.js</span>
+          <span class="tag">React Native</span>
+          <span class="tag">Expo</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Supabase</span>
+        </div>
       </article>
-    
-      <article class="project-card glass" data-tags="fullstack backend">
-        
-        <div class="project-header"><div class="project-icon">💳</div><div class="project-links"><a href="https://github.com/Pavan67u/expense-tracker" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="View Expense Tracker on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943-1.091 0-1.984.39-2.683 1.029z"/></svg></a></div></div>
-        <h3>Expense Tracker</h3><p>Cross-platform personal finance app with transaction management, category budgets, debt tracking, savings goals, recurring transactions, bill reminders, analytics, search, and CSV export.</p>
-        <div class="project-highlights"><span>Budgets and savings goals</span><span>Spending analytics</span><span>CSV export and search</span></div>
-        <div class="project-stack"><span class="tag tag-sm tag-primary">React Native</span><span class="tag tag-sm tag-blue">Expo</span><span class="tag tag-sm tag-purple">Node.js</span><span class="tag tag-sm tag-green">Express</span><span class="tag tag-sm tag-orange">PostgreSQL</span><span class="tag tag-sm tag-primary">Clerk</span></div>
+
+      <article class="project-card" data-tags="fullstack backend">
+
+        <div class="project-header">
+          <h3>Expense Tracker</h3>
+          <a href="https://github.com/Pavan67u/expense-tracker" target="_blank" rel="noopener" class="project-source" aria-label="View Expense Tracker on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Cross-platform personal finance app with transaction management, category budgets, debt tracking, savings goals, recurring transactions, bill reminders, analytics, search, and CSV export.</p>
+        <div class="project-highlights">
+          <span>Budgets and savings goals</span>
+          <span>Spending analytics</span>
+          <span>CSV export and search</span>
+        </div>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>The Expo app uses a separate Express and PostgreSQL backend so transactions, budgets, and financial goals can be managed behind one API.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>6 months of spending trends</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">React Native</span>
+          <span class="tag">Expo</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Clerk</span>
+        </div>
       </article>
-    
-      <article class="project-card glass" data-tags="fullstack backend">
-        
-        <div class="project-header"><div class="project-icon">📁</div><div class="project-links"><a href="https://github.com/Pavan67u/file-management" target="_blank" rel="noopener" class="icon-link" title="GitHub" aria-label="View File Management System on GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943-1.091 0-1.984.39-2.683 1.029z"/></svg></a></div></div>
-        <h3>File Management System</h3><p>Web-based file management and retrieval application supporting file uploads, keyword-based retrieval, and search/filter workflows. Developed using PHP and MySQL.</p>
-        <div class="project-highlights"><span>File upload and retrieval</span><span>Keyword search</span><span>Relational data storage</span></div>
-        <div class="project-stack"><span class="tag tag-sm tag-primary">PHP</span><span class="tag tag-sm tag-blue">MySQL</span><span class="tag tag-sm tag-purple">HTML</span><span class="tag tag-sm tag-green">CSS</span><span class="tag tag-sm tag-orange">JavaScript</span></div>
+
+      <article class="project-card" data-tags="fullstack backend">
+
+        <div class="project-header">
+          <h3>File Management System</h3>
+          <a href="https://github.com/Pavan67u/file-management" target="_blank" rel="noopener" class="project-source" aria-label="View File Management System on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Web-based file management and retrieval application supporting file uploads, keyword-based retrieval, and search/filter workflows. Developed using PHP and MySQL.</p>
+        <div class="project-highlights">
+          <span>File upload and retrieval</span>
+          <span>Keyword search</span>
+          <span>Relational data storage</span>
+        </div>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>The application uses keyword-based retrieval in PHP and MySQL so users can find uploaded records by keywords and filters.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 core workflows: upload and retrieval</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
       </article>
+
+      <article class="project-card" data-tags="ai">
+        <div class="project-header">
+          <h3>Stock Market Prediction System</h3>
+          <a href="https://github.com/Pavan67u/stock-predictor" target="_blank" rel="noopener" class="project-source" aria-label="View Stock Market Prediction System on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Compares four models for forecasting stock prices from historical Yahoo Finance data and technical indicators. A FastAPI service exposes predictions and a Streamlit dashboard shows model results.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>Training classical and deep-learning models on the same historical features lets the project compare LSTM forecasts against simpler baselines.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>4 models compared</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">TensorFlow</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Streamlit</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="ai">
+        <div class="project-header">
+          <h3>ClusterScope — Customer Segmentation</h3>
+          <a href="https://github.com/Pavan67u/customer-segmentation" target="_blank" rel="noopener" class="project-source" aria-label="View ClusterScope — Customer Segmentation on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Groups mall customers using age, income, and spending scores. It compares K-means with DBSCAN, visualizes the clusters with PCA, and profiles the resulting customer segments.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>The pipeline scales features before comparing K-means and DBSCAN so income and spending measurements can contribute to distance calculations on comparable scales.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 clustering methods compared</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">scikit-learn</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">PCA</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="ai">
+        <div class="project-header">
+          <h3>SentinelAI — Anomaly Detection</h3>
+          <a href="https://github.com/Pavan67u/anomaly-detection" target="_blank" rel="noopener" class="project-source" aria-label="View SentinelAI — Anomaly Detection on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Compares Isolation Forest and DBSCAN for flagging unusual credit-card transactions. The models train without fraud labels, then use known outcomes to evaluate precision and recall.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>The pipeline evaluates outliers with precision and recall because fraud is rare and overall accuracy would obscure missed fraud cases.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 anomaly detectors compared</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">scikit-learn</span>
+          <span class="tag">Pandas</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="ai fullstack">
+        <div class="project-header">
+          <h3>AI Research Assistant</h3>
+          <a href="https://github.com/Pavan67u/ai-research-assistant" target="_blank" rel="noopener" class="project-source" aria-label="View AI Research Assistant on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Turns a research question into a Markdown report. A LangGraph pipeline plans the search, gathers sources, checks claims, and drafts the report while the React interface streams progress.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>LangGraph separates planning, research, fact checks, and writing so each stage has a defined role and progress can be shown as it happens.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>4 pipeline stages</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">LangGraph</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">TF-IDF</span>
+          <span class="tag">React</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="backend">
+        <div class="project-header">
+          <h3>E-commerce Support Agent</h3>
+          <a href="https://github.com/Pavan67u/E-commerce-support-agent" target="_blank" rel="noopener" class="project-source" aria-label="View E-commerce Support Agent on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Answers policy and order-status questions for a fictional store from a command line. It searches local policy documents and checks a sample order CSV using deterministic rules.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>The agent uses local Markdown policies and CSV orders so responses can be reproduced from known inputs without a hosted model.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 question types: policies and orders</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">scikit-learn</span>
+          <span class="tag">CSV</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="backend">
+        <div class="project-header">
+          <h3>Job Application Agent</h3>
+          <a href="https://github.com/Pavan67u/job-application-agent" target="_blank" rel="noopener" class="project-source" aria-label="View Job Application Agent on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Ranks openings against a verified profile, highlights gaps, and drafts tailored résumés and cover letters for human review. Review decisions are stored in SQLite and applications stay under the user’s control.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>The workflow stores human review decisions in SQLite so drafts and review state persist across dashboard sessions.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>2 documented workflows: local demo and live discovery</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">SQLite</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="ai backend">
+        <div class="project-header">
+          <h3>AI Code Review Agent</h3>
+          <a href="https://github.com/Pavan67u/ai-code-reviewer" target="_blank" rel="noopener" class="project-source" aria-label="View AI Code Review Agent on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>Reviews pull-request diffs for security, quality, and style issues. Parallel LangGraph reviewers produce structured feedback, with repository guidelines retrieved from FAISS for the style review.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>Parallel reviewers handle security, quality, and style, then a coordinator combines their findings into structured feedback.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>3 review tracks</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">LangGraph</span>
+          <span class="tag">Claude</span>
+          <span class="tag">FAISS</span>
+          <span class="tag">FastAPI</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="ai">
+        <div class="project-header">
+          <h3>Agentic AI Practice Projects</h3>
+          <a href="https://github.com/Pavan67u/agentic-ai" target="_blank" rel="noopener" class="project-source" aria-label="View Agentic AI Practice Projects on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>A series of Python exercises covering chatbots, document retrieval, and multi-agent writing. The final exercise, Helix AI, brings the research-assistant workflow into a Streamlit interface.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>Separate exercises isolate chatbot, retrieval, and multi-agent concepts before the final Streamlit app brings them together in one interface.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>Capstone app on day 7</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Python</span>
+          <span class="tag">OpenAI API</span>
+          <span class="tag">LangChain</span>
+          <span class="tag">FAISS</span>
+          <span class="tag">Streamlit</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="backend">
+        <div class="project-header">
+          <h3>Cloud Backup and Restore</h3>
+          <a href="https://github.com/Pavan67u/cloud-based-backup-and-retreival" target="_blank" rel="noopener" class="project-source" aria-label="View Cloud Backup and Restore on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>A prototype that splits backup and restore into services for authentication, ingestion, storage, metadata, scheduling, and monitoring. The repository includes Node.js service scaffolding and a local Docker Compose environment.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>Separate ingestion, storage, metadata, and restore services give backup data and its index distinct responsibilities within the prototype.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>8 services in the prototype</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">Docker Compose</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Redis</span>
+          <span class="tag">MinIO</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-tags="web">
+        <div class="project-header">
+          <h3>Pavan Chary Portfolio</h3>
+          <a href="https://github.com/Pavan67u/portfolio" target="_blank" rel="noopener" class="project-source" aria-label="View Pavan Chary Portfolio on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p>This static site presents engineering projects, experience, and credentials. Visitors can filter the project catalog, switch themes, download the résumé, and open a contact draft in Gmail.</p>
+        <dl class="project-details">
+          <div>
+            <dt>Technical decision</dt>
+            <dd>Static HTML, CSS, and JavaScript keep deployment compatible with GitHub Pages without a build step. The browser handles filtering and theme preferences.</dd>
+          </div>
+          <div>
+            <dt>Project scope</dt>
+            <dd>5 project filters</dd>
+          </div>
+        </dl>
+        <div class="project-stack">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">GitHub Pages</span>
+        </div>
+      </article>
+    </div>
+    <div class="repository-notes">
+      <h3>Other GitHub repositories</h3>
+      <dl>
+        <div>
+          <dt><a href="https://github.com/Pavan67u/Pavan67u">GitHub profile README <span aria-hidden="true">↗</span></a></dt>
+          <dd>The introduction shown on my GitHub profile, with my engineering interests and links to my work.</dd>
+        </div>
+        <div>
+          <dt><a href="https://github.com/Pavan67u/my-repo">Daily commit log <span aria-hidden="true">↗</span></a></dt>
+          <dd>A small repository that records automated daily updates in a text log.</dd>
+        </div>
+      </dl>
     </div>
     <div class="projects-footer">
       <a href="https://github.com/Pavan67u" target="_blank" rel="noopener" class="btn btn-ghost">View all on GitHub →</a>
@@ -405,11 +762,7 @@
       <h2>Academic background</h2>
     </div>
     <div class="education-timeline">
-      <div class="edu-card glass reveal">
-        <div class="edu-left">
-          <div class="edu-icon">🎓</div>
-          <div class="edu-line"></div>
-        </div>
+      <div class="edu-card">
         <div class="edu-content">
           <div class="edu-header">
             <div>
@@ -424,10 +777,7 @@
           <p class="edu-courses"><strong>Coursework:</strong> Data Structures · DBMS · Operating Systems · OOP · Software Engineering</p>
         </div>
       </div>
-      <div class="edu-card glass reveal">
-        <div class="edu-left">
-          <div class="edu-icon">📚</div>
-        </div>
+      <div class="edu-card">
         <div class="edu-content">
           <div class="edu-header">
             <div>
@@ -453,27 +803,19 @@
       <h2>Credentials & learning</h2>
     </div>
     <div class="cert-grid">
-      <div class="cert-card glass reveal">
-        <div class="cert-logo">
-          <svg width="32" height="32" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="8" fill="#1E3A5F"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="14" font-weight="bold">IS</text></svg>
-        </div>
+      <div class="cert-card">
         <div class="cert-content">
           <h3>Java Developer Certification</h3>
           <p class="cert-issuer">Infosys Springboard</p>
           <p class="cert-details">Core Java · OOP · Collections · Exception Handling · JDBC</p>
         </div>
-        <span class="cert-badge">Verified</span>
       </div>
-      <div class="cert-card glass reveal">
-        <div class="cert-logo">
-          <svg width="32" height="32" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="8" fill="#049FD9"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="14" font-weight="bold">CNA</text></svg>
-        </div>
+      <div class="cert-card">
         <div class="cert-content">
           <h3>Data Analytics Essentials</h3>
           <p class="cert-issuer">Cisco Networking Academy</p>
           <p class="cert-details">Data literacy · Statistics · Spreadsheet analysis · Visualisation</p>
         </div>
-        <span class="cert-badge">Verified</span>
       </div>
     </div>
   </div>
@@ -484,14 +826,14 @@
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Contact</span>
-      <h2>Let's build something</h2>
-      <p class="section-desc">Open to software developer roles, internships, and interesting collaborations.</p>
+      <h2>Get in touch</h2>
+      <p class="section-desc">Open to software engineering roles, internships, and collaborations.</p>
     </div>
     <div class="contact-grid">
       <div class="contact-info">
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=charypavan685@gmail.com" target="_blank" rel="noopener" class="contact-item glass">
+        <a href="mailto:charypavan685@gmail.com" class="contact-item">
           <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
           </span>
           <div>
             <span class="contact-label">Email</span>
@@ -499,9 +841,9 @@
           </div>
           <span class="contact-arrow">→</span>
         </a>
-        <a href="https://linkedin.com/in/pavan-chary-5863873aa" target="_blank" rel="noopener" class="contact-item glass">
+        <a href="https://linkedin.com/in/pavan-chary-5863873aa" target="_blank" rel="noopener" class="contact-item">
           <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </span>
           <div>
             <span class="contact-label">LinkedIn</span>
@@ -509,9 +851,9 @@
           </div>
           <span class="contact-arrow">→</span>
         </a>
-        <a href="https://github.com/Pavan67u" target="_blank" rel="noopener" class="contact-item glass">
+        <a href="https://github.com/Pavan67u" target="_blank" rel="noopener" class="contact-item">
           <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
           </span>
           <div>
             <span class="contact-label">GitHub</span>
@@ -520,7 +862,7 @@
           <span class="contact-arrow">→</span>
         </a>
       </div>
-      <form class="contact-form glass" id="contactForm">
+      <form class="contact-form" id="contactForm">
         <div class="form-group">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" placeholder="Your name" required />
@@ -533,22 +875,24 @@
           <label for="message">Message</label>
           <textarea id="message" name="message" rows="5" placeholder="What's on your mind?" required></textarea>
         </div>
-        <button type="submit" class="btn btn-primary form-submit">Send Message →</button>
-        <p class="form-note">This form opens Gmail compose in your browser.</p>
+        <button type="submit" class="btn btn-primary form-submit">Compose in Gmail <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Review and send your message in Gmail</p>
       </form>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 <footer class="footer">
   <div class="container">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="nav-logo">PC<span class="logo-dot">.</span></span>
-        <p>Building end-to-end systems, one commit at a time.</p>
+        <span class="nav-logo">Pavan Chary</span>
+        <p>Software engineer · Hyderabad, India</p>
       </div>
-      <nav class="footer-nav">
+      <nav class="footer-nav" aria-label="Footer navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -556,13 +900,13 @@
       </nav>
       <div class="footer-social">
         <a href="https://github.com/Pavan67u" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
         </a>
         <a href="https://linkedin.com/in/pavan-chary-5863873aa" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
         </a>
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=charypavan685@gmail.com" target="_blank" rel="noopener" aria-label="Email">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
         </a>
       </div>
     </div>
@@ -573,7 +917,7 @@
 </footer>
 
 <!-- BACK TO TOP -->
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>↑</a>
 
 <script src="assets/js/main.js"></script>
 </body>

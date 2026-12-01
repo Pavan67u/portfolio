@@ -29,7 +29,7 @@ portfolio/
 ├── index.html          # Main page
 ├── assets/
 │   ├── css/style.css   # All styles + dark/light theme
-│   ├── js/main.js      # Theme, typing, filter, scroll
+│   ├── js/main.js      # Theme, filters, navigation
 │   └── images/         # Add profile photo here
 ├── README.md
 ├── sitemap.xml
@@ -55,11 +55,9 @@ Open `index.html` and edit the `<head>` meta section for SEO title/description.
 ## Features
 
 - Dark / Light mode (persisted in localStorage)
-- Typing animation in hero
-- Scroll reveal animations
-- Project filter (All / AI-ML / Full-Stack / Backend)
+- Project filter (All / AI-ML / Full-Stack / Backend / Web)
 - Mobile navigation
-- Contact form (opens mail client)
+- Contact form (opens Gmail compose)
 - Back-to-top button
 - ATS-friendly content
 - SEO meta + Open Graph + JSON-LD
@@ -71,3 +69,5 @@ No external JS dependencies. Single CSS file. Lazy-load ready.
 
 ---
 Built by Auvsula Pavan Chary · 2026
+
+Design pass by the [Unslop method](https://heydamir.design/unslop) by Damir Sokolovsky (CC BY 4.0).
